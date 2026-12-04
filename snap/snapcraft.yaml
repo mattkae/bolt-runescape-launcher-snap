@@ -1,7 +1,7 @@
 name: bolt-runescape-launcher
 title: Bolt Launcher (unofficial snap)
 base: core26
-version: '0.24.0'
+version: '0.25.1'
 grade: stable
 confinement: strict
 license: AGPL-3.0-only
@@ -99,7 +99,7 @@ parts:
     after: [cef]
     plugin: cmake
     source: https://codeberg.org/Adamcake/Bolt.git
-    source-tag: '0.24.0'
+    source-tag: '0.25.1'
     source-submodules:
       - modules/fmt
       - modules/hashmap
